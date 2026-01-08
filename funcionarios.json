@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "João Paulo de Souza",
+    "cargo": "Assitente de TI",
+    "salario": 2000.0,
+    "ativo": true
+  },
+  {
+    "id": 2,
+    "nome": "João",
+    "cargo": "Ti",
+    "salario": 2000.0,
+    "ativo": false
+  }
+]
